@@ -840,3 +840,4 @@ window.customCards.push({
   preview: true,
   documentationURL: "https://github.com/tioan/air-dots-card",
 });
+const = 1;
